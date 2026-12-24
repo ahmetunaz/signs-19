@@ -1,0 +1,26 @@
+# The code 19 in the Quran: sura and verse numbers
+
+> Numbers built only from the Quran's sura numbers and the number of verses in each sura are multiples of 19, as God's Messenger of the Covenant Rashad Khalifa shows in Appendix 1 of Quran: The Final Testament. They hold when Sura 9 has 127 verses and all fail when it has 129 (Appendix 24: the code rejects only 9:128-129). Each page gives the full data and a short Python program that rebuilds every number from the Tanzil "Simple Clean" text.
+
+Key facts:
+- 114 suras, 6234 numbered verses (Sura 9 = 127); with the 112 un-numbered Basmalahs, 6346 = 19 × 334.
+- Sura numbers 6555 + numbers of verses 6234 + sums of verse numbers 333410 = 346199 = 19 × 19 × 959. With Sura 9 at 129 verses: 346458, remainder 12.
+- 29 initialed suras: 190133 = 19 × 10007. 85 un-initialed suras: 156066 = 19 × 8214.
+- Each sura's number of verses followed by all its verse numbers, for all 114 suras, gives a number of 12692 digits (19 × 668) that is a multiple of 19. With Sura 9 at 129 verses: 12698 digits, remainder 4.
+- The long-numbers page lists the 4 table totals and 15 long numbers of Appendix 1 (up to 12930 digits); every one is a multiple of 19 with Sura 9 at 127 verses and none is with 129.
+
+## English
+- [The code 19 in the Quran: sura and verse numbers](/en/): overview, verses 74:30-35, how to run the program
+- [346199 = 19 × 19 × 959](/en/346199): the full table of 114 suras
+- [A number of 12692 digits](/en/12692-digits): the whole number
+- [The long numbers of Appendix 1](/en/long-numbers): every table total and long number, with digits and remainders
+
+## Türkçe
+- [Kuran'daki 19 kodu: sure ve ayet numaraları](/tr/)
+- [346199 = 19 × 19 × 959](/tr/346199)
+- [12692 basamaklı sayı](/tr/12692-basamak)
+- [Ek 1'deki uzun sayılar](/tr/uzun-sayilar)
+
+## Data and code
+- [verse-counts.txt](/data/verse-counts.txt): number of verses in each sura
+- [sura_verse.py](/code/sura_verse.py), [sure_ayet.py](/code/sure_ayet.py): the program in English and Turkish

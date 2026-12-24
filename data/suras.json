@@ -1,0 +1,800 @@
+[
+{
+"sura": 1,
+"arabic_tr": "El-Fatiha",
+"name_tr": "Anahtar",
+"arabic_en": "Al-Fãtehah",
+"name_en": "The Key"
+},
+{
+"sura": 2,
+"arabic_tr": "El-Bakara",
+"name_tr": "Düve",
+"arabic_en": "Al-Baqarah",
+"name_en": "The Heifer"
+},
+{
+"sura": 3,
+"arabic_tr": "Al-i İmran",
+"name_tr": "İmran Ailesi",
+"arabic_en": "Ãli-’Imrãn",
+"name_en": "The Amramites"
+},
+{
+"sura": 4,
+"arabic_tr": "El-Nisã’",
+"name_tr": "Kadınlar",
+"arabic_en": "Al-Nesã’",
+"name_en": "Women"
+},
+{
+"sura": 5,
+"arabic_tr": "El-Ma’ide",
+"name_tr": "Ziyafet",
+"arabic_en": "Al-Mã’edah",
+"name_en": "The Feast"
+},
+{
+"sura": 6,
+"arabic_tr": "El-En’am",
+"name_tr": "Çiftlik Hayvanları",
+"arabic_en": "Al-An‘ãm",
+"name_en": "Livestock"
+},
+{
+"sura": 7,
+"arabic_tr": "El-A’raf",
+"name_tr": "Araf",
+"arabic_en": "Al-A‘arãf",
+"name_en": "The Purgatory"
+},
+{
+"sura": 8,
+"arabic_tr": "El-Enfal",
+"name_tr": "Savaş Ganimetleri",
+"arabic_en": "Al-Anfãl",
+"name_en": "The Spoils of War"
+},
+{
+"sura": 9,
+"arabic_tr": "Berâe",
+"name_tr": "Ültimatom",
+"arabic_en": "Barã’ah",
+"name_en": "Ultimatum"
+},
+{
+"sura": 10,
+"arabic_tr": "Yunus",
+"name_tr": "Yunus",
+"arabic_en": "Younus",
+"name_en": "Jonah"
+},
+{
+"sura": 11,
+"arabic_tr": "Hûd",
+"name_tr": "Hûd",
+"arabic_en": "Hûd",
+"name_en": "Hûd"
+},
+{
+"sura": 12,
+"arabic_tr": "Yusuf",
+"name_tr": "Yusuf",
+"arabic_en": "Yousuf",
+"name_en": "Joseph"
+},
+{
+"sura": 13,
+"arabic_tr": "El-Ra’ad",
+"name_tr": "Gök Gürültüsü",
+"arabic_en": "Al-Ra‘ad",
+"name_en": "Thunder"
+},
+{
+"sura": 14,
+"arabic_tr": "İbrahîm",
+"name_tr": "İbrahim",
+"arabic_en": "Ibrahîm",
+"name_en": "Abraham"
+},
+{
+"sura": 15,
+"arabic_tr": "El-Hicr",
+"name_tr": "Hicr Vadisi",
+"arabic_en": "Al-Hijr",
+"name_en": "Al-Hijr Valley"
+},
+{
+"sura": 16,
+"arabic_tr": "El-Nahl",
+"name_tr": "Arı",
+"arabic_en": "Al-Nahl",
+"name_en": "The Bee"
+},
+{
+"sura": 17,
+"arabic_tr": "Benî İsrail",
+"name_tr": "İsrailoğulları",
+"arabic_en": "Banî Israel",
+"name_en": "The Children of Israel"
+},
+{
+"sura": 18,
+"arabic_tr": "El-Kehf",
+"name_tr": "Mağara",
+"arabic_en": "Al-Kahf",
+"name_en": "The Cave"
+},
+{
+"sura": 19,
+"arabic_tr": "Meryem",
+"name_tr": "Meryem",
+"arabic_en": "Maryam",
+"name_en": "Mary"
+},
+{
+"sura": 20,
+"arabic_tr": "Tã Hã",
+"name_tr": "T. H.",
+"arabic_en": "Tã Hã",
+"name_en": "T. H."
+},
+{
+"sura": 21,
+"arabic_tr": "El-Enbiya",
+"name_tr": "Peygamberler",
+"arabic_en": "Al-Anbyã’",
+"name_en": "The Prophets"
+},
+{
+"sura": 22,
+"arabic_tr": "El-Hac",
+"name_tr": "Kutsal Yolculuk",
+"arabic_en": "Al-Hajj",
+"name_en": "Pilgrimage"
+},
+{
+"sura": 23,
+"arabic_tr": "El-Muminun",
+"name_tr": "İnananlar",
+"arabic_en": "Al-Mu’minûn",
+"name_en": "The Believers"
+},
+{
+"sura": 24,
+"arabic_tr": "El-Nur",
+"name_tr": "Işık",
+"arabic_en": "Al-Noor",
+"name_en": "Light"
+},
+{
+"sura": 25,
+"arabic_tr": "El-Furkan",
+"name_tr": "Yasa Kitabı",
+"arabic_en": "Al-Furqãn",
+"name_en": "The Statute Book"
+},
+{
+"sura": 26,
+"arabic_tr": "El-Şu‘arã’",
+"name_tr": "Şairler",
+"arabic_en": "Al-Shu‘arã’",
+"name_en": "The Poets"
+},
+{
+"sura": 27,
+"arabic_tr": "El-Neml",
+"name_tr": "Karınca",
+"arabic_en": "Al-Naml",
+"name_en": "The Ant"
+},
+{
+"sura": 28,
+"arabic_tr": "El-Kasas",
+"name_tr": "Tarih",
+"arabic_en": "Al-Qasas",
+"name_en": "History"
+},
+{
+"sura": 29,
+"arabic_tr": "El-Ankebut",
+"name_tr": "Örümcek",
+"arabic_en": "Al-‘Ankaboot",
+"name_en": "The Spider"
+},
+{
+"sura": 30,
+"arabic_tr": "El-Rum",
+"name_tr": "Romalılar",
+"arabic_en": "Al-Room",
+"name_en": "Romans"
+},
+{
+"sura": 31,
+"arabic_tr": "Lokman",
+"name_tr": "Lokman",
+"arabic_en": "Luqmãn",
+"name_en": "Luqmãn"
+},
+{
+"sura": 32,
+"arabic_tr": "El-Secde",
+"name_tr": "Secde",
+"arabic_en": "Al-Sajdah",
+"name_en": "Prostration"
+},
+{
+"sura": 33,
+"arabic_tr": "El-Ahzâb",
+"name_tr": "Taraflar",
+"arabic_en": "Al-Ahzãb",
+"name_en": "The Parties"
+},
+{
+"sura": 34,
+"arabic_tr": "Saba’",
+"name_tr": "Saba",
+"arabic_en": "Saba’",
+"name_en": "Sheba"
+},
+{
+"sura": 35,
+"arabic_tr": "Fãtır",
+"name_tr": "Başlatan",
+"arabic_en": "Fãter",
+"name_en": "Initiator"
+},
+{
+"sura": 36,
+"arabic_tr": "Ya Sîn",
+"name_tr": "Y. S.",
+"arabic_en": "Yã Sîn",
+"name_en": "Y. S."
+},
+{
+"sura": 37,
+"arabic_tr": "El-Saffat",
+"name_tr": "Düzenleyenler",
+"arabic_en": "Al-Sãffãt",
+"name_en": "The Arrangers"
+},
+{
+"sura": 38,
+"arabic_tr": "Saad",
+"name_tr": "S",
+"arabic_en": "Saad",
+"name_en": "S"
+},
+{
+"sura": 39,
+"arabic_tr": "El-Zümer",
+"name_tr": "Büyük Kalabalıklar",
+"arabic_en": "Al-Zumar",
+"name_en": "The Throngs"
+},
+{
+"sura": 40,
+"arabic_tr": "Ğafir",
+"name_tr": "Bağışlayıcı",
+"arabic_en": "Ghãfer",
+"name_en": "Forgiver"
+},
+{
+"sura": 41,
+"arabic_tr": "Fussilet",
+"name_tr": "Detaylandırılmış",
+"arabic_en": "Fussilat",
+"name_en": "Detailed"
+},
+{
+"sura": 42,
+"arabic_tr": "El-Şura",
+"name_tr": "İstişare",
+"arabic_en": "Al-Shoorã",
+"name_en": "Consultation"
+},
+{
+"sura": 43,
+"arabic_tr": "El-Zuhruf",
+"name_tr": "Süsler",
+"arabic_en": "Al-Zukhruf",
+"name_en": "Ornaments"
+},
+{
+"sura": 44,
+"arabic_tr": "El-Duhan",
+"name_tr": "Duman",
+"arabic_en": "Al-Dukhãn",
+"name_en": "Smoke"
+},
+{
+"sura": 45,
+"arabic_tr": "El-Casiye",
+"name_tr": "Diz Çöküş",
+"arabic_en": "Al-Jãtheyah",
+"name_en": "Kneeling"
+},
+{
+"sura": 46,
+"arabic_tr": "El-Ahkâf",
+"name_tr": "Kum Tepeleri",
+"arabic_en": "Al-Ahqãf",
+"name_en": "The Dunes"
+},
+{
+"sura": 47,
+"arabic_tr": "",
+"name_tr": "Muhammed",
+"arabic_en": "",
+"name_en": "Muhammad"
+},
+{
+"sura": 48,
+"arabic_tr": "El-Fetih",
+"name_tr": "Galibiyet",
+"arabic_en": "Al-Fatt-h",
+"name_en": "Victory"
+},
+{
+"sura": 49,
+"arabic_tr": "El-Hucurat",
+"name_tr": "Duvarlar",
+"arabic_en": "Al-Hujurãt",
+"name_en": "The Walls"
+},
+{
+"sura": 50,
+"arabic_tr": "Qaf",
+"name_tr": "Q",
+"arabic_en": "Qãf",
+"name_en": "Q"
+},
+{
+"sura": 51,
+"arabic_tr": "El-Zariyat",
+"name_tr": "Rüzgârları Sürükleyenler",
+"arabic_en": "Al-Dhãreyãt",
+"name_en": "Drivers of the Winds"
+},
+{
+"sura": 52,
+"arabic_tr": "El-Tur",
+"name_tr": "Sina Dağı",
+"arabic_en": "Al-Toor",
+"name_en": "Mt. Sinai"
+},
+{
+"sura": 53,
+"arabic_tr": "El-Necm",
+"name_tr": "Yıldızlar",
+"arabic_en": "Al-Najm",
+"name_en": "The Stars"
+},
+{
+"sura": 54,
+"arabic_tr": "El-Kamer",
+"name_tr": "Ay",
+"arabic_en": "Al-Qamar",
+"name_en": "The Moon"
+},
+{
+"sura": 55,
+"arabic_tr": "El-Rahman",
+"name_tr": "En Lütufkâr",
+"arabic_en": "Al-Rahmaan",
+"name_en": "Most Gracious"
+},
+{
+"sura": 56,
+"arabic_tr": "El-Vakıa",
+"name_tr": "Kaçınılmaz Olan",
+"arabic_en": "Al-Waaqe‘ah",
+"name_en": "The Inevitable"
+},
+{
+"sura": 57,
+"arabic_tr": "El-Hadid",
+"name_tr": "Demir",
+"arabic_en": "Al-Hadeed",
+"name_en": "Iron"
+},
+{
+"sura": 58,
+"arabic_tr": "El-Mücadele",
+"name_tr": "Tartışma",
+"arabic_en": "Al-Mujaadalah",
+"name_en": "The Debate"
+},
+{
+"sura": 59,
+"arabic_tr": "El-Haşr",
+"name_tr": "Çıkış",
+"arabic_en": "Al-Hashr",
+"name_en": "Exodus"
+},
+{
+"sura": 60,
+"arabic_tr": "El-Mumtahine",
+"name_tr": "Test",
+"arabic_en": "Al-Mumtahanah",
+"name_en": "The Test"
+},
+{
+"sura": 61,
+"arabic_tr": "El-Saff",
+"name_tr": "Sütun",
+"arabic_en": "Al-Suff",
+"name_en": "The Column"
+},
+{
+"sura": 62,
+"arabic_tr": "El-Cum’a",
+"name_tr": "Cuma",
+"arabic_en": "AI-Jumu‘ah",
+"name_en": "Friday"
+},
+{
+"sura": 63,
+"arabic_tr": "El-Münafikun",
+"name_tr": "İkiyüzlüler",
+"arabic_en": "Al-Munaafeqoon",
+"name_en": "The Hypocrites"
+},
+{
+"sura": 64,
+"arabic_tr": "El-Teğabun",
+"name_tr": "Karşılıklı Suçlama",
+"arabic_en": "Al-Taghaabun",
+"name_en": "Mutual Blaming"
+},
+{
+"sura": 65,
+"arabic_tr": "El-Talak",
+"name_tr": "Boşanma",
+"arabic_en": "Al-Talaaq",
+"name_en": "Divorce"
+},
+{
+"sura": 66,
+"arabic_tr": "El-Tahrim",
+"name_tr": "Haram Kılmak",
+"arabic_en": "Al-Tahreem",
+"name_en": "Prohibition"
+},
+{
+"sura": 67,
+"arabic_tr": "El-Mülk",
+"name_tr": "Hükümranlık",
+"arabic_en": "Al-Mulk",
+"name_en": "Kingship"
+},
+{
+"sura": 68,
+"arabic_tr": "El-Kalem",
+"name_tr": "Kalem",
+"arabic_en": "Al-Qalam",
+"name_en": "The Pen"
+},
+{
+"sura": 69,
+"arabic_tr": "El-Hakka",
+"name_tr": "Tartışmasız",
+"arabic_en": "Al-Haaqqah",
+"name_en": "Incontestable"
+},
+{
+"sura": 70,
+"arabic_tr": "El-Mearic",
+"name_tr": "Zirveler",
+"arabic_en": "Al-Ma‘aarej",
+"name_en": "The Heights"
+},
+{
+"sura": 71,
+"arabic_tr": "",
+"name_tr": "Nuh",
+"arabic_en": "",
+"name_en": "Noah"
+},
+{
+"sura": 72,
+"arabic_tr": "El-Cin",
+"name_tr": "Cinler",
+"arabic_en": "Al-Jinn",
+"name_en": "Jinns"
+},
+{
+"sura": 73,
+"arabic_tr": "El-Müzzemmil",
+"name_tr": "Örtülmüş",
+"arabic_en": "Al-Muzzammil",
+"name_en": "Cloaked"
+},
+{
+"sura": 74,
+"arabic_tr": "El-Müddessir",
+"name_tr": "Gizlenmiş Sır",
+"arabic_en": "Al-Muddath-thir",
+"name_en": "The Hidden Secret"
+},
+{
+"sura": 75,
+"arabic_tr": "El-Kıyame",
+"name_tr": "Diriliş",
+"arabic_en": "Al-Qeyaamah",
+"name_en": "Resurrection"
+},
+{
+"sura": 76,
+"arabic_tr": "El-İnsan",
+"name_tr": "İnsan",
+"arabic_en": "Al-Insaan",
+"name_en": "The Human"
+},
+{
+"sura": 77,
+"arabic_tr": "El-Murselat",
+"name_tr": "Sevk Edilen",
+"arabic_en": "Al-Mursalaat",
+"name_en": "Dispatched"
+},
+{
+"sura": 78,
+"arabic_tr": "El-Nebe",
+"name_tr": "Olay",
+"arabic_en": "Al-Naba’",
+"name_en": "The Event"
+},
+{
+"sura": 79,
+"arabic_tr": "El-Naziat",
+"name_tr": "Koparanlar",
+"arabic_en": "Al-Naaze‘aat",
+"name_en": "The Snatchers"
+},
+{
+"sura": 80,
+"arabic_tr": "Abese",
+"name_tr": "Surat Astı",
+"arabic_en": "‘Abasa",
+"name_en": "He Frowned"
+},
+{
+"sura": 81,
+"arabic_tr": "El-Tekvir",
+"name_tr": "Yuvarlanma",
+"arabic_en": "Al-Takweer",
+"name_en": "The Rolling"
+},
+{
+"sura": 82,
+"arabic_tr": "El-İnfitar",
+"name_tr": "Parçalara Ayrılma",
+"arabic_en": "Al-Infitaar",
+"name_en": "The Shattering"
+},
+{
+"sura": 83,
+"arabic_tr": "El-Mutaffifin",
+"name_tr": "Hile Yapanlar",
+"arabic_en": "Al-Mutaffifeen",
+"name_en": "The Cheaters"
+},
+{
+"sura": 84,
+"arabic_tr": "El-İnşikak",
+"name_tr": "Yarılma",
+"arabic_en": "Al-Inshiqaaq",
+"name_en": "The Rupture"
+},
+{
+"sura": 85,
+"arabic_tr": "El-Buruc",
+"name_tr": "Galaksiler",
+"arabic_en": "Al-Burooj",
+"name_en": "The Galaxies"
+},
+{
+"sura": 86,
+"arabic_tr": "El-Tarık",
+"name_tr": "Parlak Yıldız",
+"arabic_en": "Al-Taareq",
+"name_en": "The Bright Star"
+},
+{
+"sura": 87,
+"arabic_tr": "El-A’la",
+"name_tr": "Yüceler Yücesi",
+"arabic_en": "Al-A‘alaa",
+"name_en": "The Most High"
+},
+{
+"sura": 88,
+"arabic_tr": "El-Ğaşiye",
+"name_tr": "Bunaltıcı",
+"arabic_en": "Al-Ghaasheyah",
+"name_en": "Overwhelming"
+},
+{
+"sura": 89,
+"arabic_tr": "El-Fecr",
+"name_tr": "Şafak",
+"arabic_en": "Al-Fajr",
+"name_en": "Dawn"
+},
+{
+"sura": 90,
+"arabic_tr": "El-Beled",
+"name_tr": "Kent",
+"arabic_en": "Al-Balad",
+"name_en": "The Town"
+},
+{
+"sura": 91,
+"arabic_tr": "El-Şems",
+"name_tr": "Güneş",
+"arabic_en": "Al-Shams",
+"name_en": "The Sun"
+},
+{
+"sura": 92,
+"arabic_tr": "El-Leyl",
+"name_tr": "Gece",
+"arabic_en": "Al-Layl",
+"name_en": "The Night"
+},
+{
+"sura": 93,
+"arabic_tr": "El-Duha",
+"name_tr": "Kuşluk Vakti",
+"arabic_en": "Al-Duhaa",
+"name_en": "The Forenoon"
+},
+{
+"sura": 94,
+"arabic_tr": "El-Şarh",
+"name_tr": "Öfkeyi Yatıştırmak",
+"arabic_en": "Al-Sharrhh",
+"name_en": "Cooling the Temper"
+},
+{
+"sura": 95,
+"arabic_tr": "El-Tin",
+"name_tr": "İncir",
+"arabic_en": "Al-Teen",
+"name_en": "The Fig"
+},
+{
+"sura": 96,
+"arabic_tr": "El-Alak",
+"name_tr": "Embriyo",
+"arabic_en": "Al-‘Alaq",
+"name_en": "The Embryo"
+},
+{
+"sura": 97,
+"arabic_tr": "El-Kadr",
+"name_tr": "Kader",
+"arabic_en": "Al-Qadr",
+"name_en": "Destiny"
+},
+{
+"sura": 98,
+"arabic_tr": "El-Beyyine",
+"name_tr": "Kanıt",
+"arabic_en": "Al-Bayyinah",
+"name_en": "Proof"
+},
+{
+"sura": 99,
+"arabic_tr": "El-Zilzal",
+"name_tr": "Sarsıntı",
+"arabic_en": "Al-Zalzalah",
+"name_en": "The Quake"
+},
+{
+"sura": 100,
+"arabic_tr": "El-Adiyat",
+"name_tr": "Dörtnala Koşanlar",
+"arabic_en": "Al-‘Aadeyaat",
+"name_en": "The Gallopers"
+},
+{
+"sura": 101,
+"arabic_tr": "El-Karia",
+"name_tr": "Şok Edici",
+"arabic_en": "Al-Qaare‘ah",
+"name_en": "The Shocker"
+},
+{
+"sura": 102,
+"arabic_tr": "El-Tekasür",
+"name_tr": "İstiflemek",
+"arabic_en": "Al-Takaathur",
+"name_en": "Hoarding"
+},
+{
+"sura": 103,
+"arabic_tr": "El-Asr",
+"name_tr": "İkindi",
+"arabic_en": "Al-‘Asr",
+"name_en": "The Afternoon"
+},
+{
+"sura": 104,
+"arabic_tr": "El-Hümeze",
+"name_tr": "Arkadan Çekiştiren",
+"arabic_en": "Al-Humazah",
+"name_en": "The Backbiter"
+},
+{
+"sura": 105,
+"arabic_tr": "El-Fil",
+"name_tr": "Fil",
+"arabic_en": "Al-Feel",
+"name_en": "The Elephant"
+},
+{
+"sura": 106,
+"arabic_tr": "Kureyş",
+"name_tr": "Kureyş Kabilesi",
+"arabic_en": "The Quraish Tribe",
+"name_en": "Quraish"
+},
+{
+"sura": 107,
+"arabic_tr": "El-Maun",
+"name_tr": "Bağış",
+"arabic_en": "Al-Maa‘oon",
+"name_en": "Charity"
+},
+{
+"sura": 108,
+"arabic_tr": "El-Kevser",
+"name_tr": "Cömertçe Verilmiş Nimet",
+"arabic_en": "Al-Kawthar",
+"name_en": "Bounty"
+},
+{
+"sura": 109,
+"arabic_tr": "El-Kafirun",
+"name_tr": "İnkârcılar",
+"arabic_en": "Al-Kaaferoon",
+"name_en": "The Disbelievers"
+},
+{
+"sura": 110,
+"arabic_tr": "El-Nasr",
+"name_tr": "Zafer",
+"arabic_en": "Al-Nassr",
+"name_en": "Triumph"
+},
+{
+"sura": 111,
+"arabic_tr": "El-Mesed",
+"name_tr": "Dikenler",
+"arabic_en": "Al-Masad",
+"name_en": "Thorns"
+},
+{
+"sura": 112,
+"arabic_tr": "El-İhlas",
+"name_tr": "Mutlaklık",
+"arabic_en": "Al-Ikhlaas",
+"name_en": "Absoluteness"
+},
+{
+"sura": 113,
+"arabic_tr": "El-Felak",
+"name_tr": "Tan Vakti",
+"arabic_en": "Al-Falaq",
+"name_en": "Daybreak"
+},
+{
+"sura": 114,
+"arabic_tr": "El-Nas",
+"name_tr": "İnsanlar",
+"arabic_en": "Al-Naas",
+"name_en": "People"
+}
+]
