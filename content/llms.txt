@@ -1,26 +1,45 @@
-# The code 19 in the Quran: sura and verse numbers
+# The code 19 in the Quran: calculations, tables and programs
 
-> Numbers built only from the Quran's sura numbers and the number of verses in each sura are multiples of 19, as God's Messenger of the Covenant Rashad Khalifa shows in Appendix 1 of Quran: The Final Testament. They hold when Sura 9 has 127 verses and all fail when it has 129 (Appendix 24: the code rejects only 9:128-129). Each page gives the full data and a short Python program that rebuilds every number from the Tanzil "Simple Clean" text.
+> The Quran's sura and verse numbers, its letters and its words are built on 19, as God's Messenger of the Covenant Rashad Khalifa shows in Appendix 1 of Quran: The Final Testament. The results hold when Sura 9 has 127 verses; counting 9:128-129 changes many of them, and every changed number stops being a multiple of 19 (Appendix 24: the code rejects only 9:128-129). Each page gives the full data, and two short Python programs rebuild every number from the Tanzil "Simple Clean" and "Uthmani" texts.
 
-Key facts:
+Key facts, sura and verse numbers:
 - 114 suras, 6234 numbered verses (Sura 9 = 127); with the 112 un-numbered Basmalahs, 6346 = 19 × 334.
 - Sura numbers 6555 + numbers of verses 6234 + sums of verse numbers 333410 = 346199 = 19 × 19 × 959. With Sura 9 at 129 verses: 346458, remainder 12.
 - 29 initialed suras: 190133 = 19 × 10007. 85 un-initialed suras: 156066 = 19 × 8214.
 - Each sura's number of verses followed by all its verse numbers, for all 114 suras, gives a number of 12692 digits (19 × 668) that is a multiple of 19. With Sura 9 at 129 verses: 12698 digits, remainder 4.
 - The long-numbers page lists the 4 table totals and 15 long numbers of Appendix 1 (up to 12930 digits); every one is a multiple of 19 with Sura 9 at 127 verses and none is with 129.
 
+Key facts, letters and words (Uthmani text):
+- The Basmalah (1:1) has 19 letters. The first revelation (96:1-5) has 19 words and 76 letters (19 × 4); Sura 96 has 19 verses and 304 letters (19 × 16). The last revelation (Sura 110) has 19 words, and 110:1 has 19 letters.
+- The Basmalah occurs 114 times (missing from Sura 9, twice in Sura 27). Sura 9 to Sura 27 is 19 suras; their numbers add up to 342 (19 × 18), the number of words between the two Basmalahs of Sura 27.
+- The 30 different whole numbers the Quran mentions add up to 162146 (19 × 8534).
+- Quranic Initials: Q 57 in Sura 50 and 57 in Sura 42; Saad 152 in Suras 7, 19, 38; NuN 133 in Sura 68; Y.S. 285 in Sura 36; H.M. 2147 in Suras 40-46; 'A.S.Q. 209 in Sura 42; K.H.Y.'A.S. 798 in Sura 19; H., T.H., T.S., T.S.M. 1767 in Suras 19, 20, 26, 27, 28.
+- The word God (Allah): 2698 times (19 × 142); sum of the verse numbers where it occurs 118123 (19 × 6217); 2641 from 2:1 to 68:1 and 57 outside.
+- The four words of the Basmalah: Ism 19, Allah 2698, Al-Rahman 57, Al-Raheem 114.
+- With 9:128-129 counted: God 2699, Raheem 115, verses 6348; 26 counts of Appendix 24 change and none of them is a multiple of 19.
+
 ## English
-- [The code 19 in the Quran: sura and verse numbers](/en/): overview, verses 74:30-35, how to run the program
+- [The code 19 in the Quran](/en/): overview, verses 74:30-35, how to run both programs and how they count
 - [346199 = 19 × 19 × 959](/en/346199): the full table of 114 suras
 - [A number of 12692 digits](/en/12692-digits): the whole number
 - [The long numbers of Appendix 1](/en/long-numbers): every table total and long number, with digits and remainders
+- [The simple facts](/en/simple-facts): the 19 simple facts of Appendix 1
+- [The Quranic Initials](/en/quranic-initials): every initial counted in its own suras
+- [The word God (Allah)](/en/the-word-allah): the word God and the four words of the Basmalah
+- [The two sentences at the end of Sura 9](/en/sura-9-last-two-sentences): what happened, and 26 counts with 127 and 129 verses
 
 ## Türkçe
-- [Kuran'daki 19 kodu: sure ve ayet numaraları](/tr/)
+- [Kuran'daki 19 kodu](/tr/)
 - [346199 = 19 × 19 × 959](/tr/346199)
 - [12692 basamaklı sayı](/tr/12692-basamak)
 - [Ek 1'deki uzun sayılar](/tr/uzun-sayilar)
+- [Basit gerçekler](/tr/basit-gercekler)
+- [Başlangıç harfleri](/tr/baslangic-harfleri)
+- [Allah kelimesi](/tr/allah-kelimesi)
+- [Sure 9'un sonundaki iki cümle](/tr/sure-9-son-iki-cumle)
 
 ## Data and code
 - [verse-counts.txt](/data/verse-counts.txt): number of verses in each sura
-- [sura_verse.py](/code/sura_verse.py), [sure_ayet.py](/code/sure_ayet.py): the program in English and Turkish
+- [sura_verse.py](/code/sura_verse.py), [sure_ayet.py](/code/sure_ayet.py): the sura and verse number program in English and Turkish
+- [counts.py](/code/counts.py), [sayimlar.py](/code/sayimlar.py): the letter and word counting program in English and Turkish
+- [counts-127.txt](/data/counts-127.txt), [counts-129.txt](/data/counts-129.txt): what the counting program prints with Sura 9 at 127 and at 129 verses
