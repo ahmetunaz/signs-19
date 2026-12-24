@@ -97,7 +97,7 @@ def numbers_table(lang, built):
     return '\n'.join(rows)
 
 
-def preview(n, head=60, tail=30):
+def preview(n, head=36, tail=22):
     return f'{n[:head]}…{n[-tail:]}'
 
 
@@ -156,7 +156,8 @@ def markdown(text):
             cells = [[c.strip() for c in l.strip().strip('|').split('|')] for l in lines if not re.match(r'^\|[-| ]+\|$', l)]
             head, body = cells[0], cells[1:]
             num = lambda c: ' class="n"' if re.fullmatch(r'[\d\u2009×=\s*()]+', c.replace('**', '')) else ''
-            t = '<div class="table"><table><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>'
+            wide = ' class="wide"' if len(head) > 5 else ''
+            t = f'<div class="table"><table{wide}><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>'
             t += ''.join('<tr>' + ''.join(f'<td{num(c)}>{inline(c)}</td>' for c in r) + '</tr>' for r in body)
             out.append(t + '</tbody></table></div>')
         elif first.startswith('    '):
@@ -188,6 +189,7 @@ code,pre{font:15px/1.5 Menlo,Consolas,monospace}
 pre{background:#f0ebe1;padding:.8rem;overflow-x:auto;white-space:pre}
 .table{overflow-x:auto}
 table{border-collapse:collapse;font-size:.92rem;margin:1rem 0;width:100%}
+table.wide{min-width:40rem}
 th,td{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;vertical-align:top}
 td:first-child{white-space:nowrap}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
