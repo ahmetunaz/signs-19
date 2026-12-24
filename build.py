@@ -278,6 +278,8 @@ def main():
         shutil.copy(ROOT / 'code' / script, OUT / 'code' / script)
     for name in ('index.html', '404.html', 'llms.txt', '_headers'):
         shutil.copy(ROOT / 'content' / name, OUT / name)
+    key = (ROOT / 'content' / 'indexnow-key.txt').read_text().strip()
+    shutil.copy(ROOT / 'content' / f'{key}.txt', OUT / f'{key}.txt')  # proves the site to IndexNow
     urls.insert(0, f'{BASE}/')
     (OUT / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + BASE + '/sitemap.xml\n', encoding='utf-8')
     (OUT / 'sitemap.xml').write_text(
